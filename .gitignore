@@ -16,10 +16,6 @@ __pycache__/
 *.sqlite3
 *.db
 
-# Variables de entorno y posibles secretos
-.env
-*.env
-
 # Archivos temporales del sistema
 .DS_Store
 Thumbs.db
