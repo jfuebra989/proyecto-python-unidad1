@@ -78,6 +78,7 @@ python test.py
 | 0.1.0 | 07/05/2026 | Incorporación inicial del archivo `mychar.py` con la función `cadena_mas_larga`. |
 | 0.1.1 | 07/05/2026 | Incorporación del archivo `test.py` con pruebas unitarias mediante `unittest`. |
 | 0.1.2 | 07/05/2026 | Creación del fichero `README.md` con información técnica, guía de despliegue, trazabilidad y checklist de seguridad. |
+| 0.2.0 | 07/05/2026 | Configuración de firma GPG para verificación de identidad en commits. |
 
 ## Checklist de seguridad
 
