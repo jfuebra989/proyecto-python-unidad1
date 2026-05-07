@@ -1,0 +1,25 @@
+# Ficheros de registro o depuración
+*.log
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Caché y ficheros generados por Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ficheros de base de datos local o volátiles
+*.sqlite3
+*.db
+
+# Variables de entorno y posibles secretos
+.env
+*.env
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
